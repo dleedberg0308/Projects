@@ -1,5 +1,14 @@
 # Author: Derek Leedberg
 # This is a launcher tool for Odysseus tool
+# This script, when run, automatically runs the docker compose up 
+# command for Pewdiepie's Oddyseus AI workspace. It also automatically opens Ollama
+# and Docker Desktop, and opens a chrome window directly to localhost7000. That window
+# is monitored, and when closed, the docker compose down command and closes Ollama and Docker Desktop.
+
+# IF YOU WANT TO USE THIS
+# Change the paths on lines 54-58 to your own file locations.
+
+
 import os
 import subprocess
 import time
